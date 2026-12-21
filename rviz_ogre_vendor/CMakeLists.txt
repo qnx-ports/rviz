@@ -83,7 +83,7 @@ endif()
 
 ament_vendor(ogre_vendor
   VCS_URL https://github.com/qnx-ports/ogre.git
-  VCS_VERSION rviz_14_1_19_qnx-r2
+  VCS_VERSION rviz_14_1_19_qnx-r3
   CMAKE_ARGS
     -DOGRE_STATIC:BOOL=OFF
     -DOGRE_INSTALL_PDB:BOOL=OFF
